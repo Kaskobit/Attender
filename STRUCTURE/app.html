@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Attender</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/sis.css" />
+</head>
+<body>
+  <div id="alertBanner" class="nws-alert-banner hidden" role="alert" aria-live="assertive">
+    <div class="nws-alert-inner">
+      <strong id="alertBannerTitle">TORNADO WATCH</strong>
+      <span id="alertBannerDetail"></span>
+    </div>
+  </div>
+
+  <div class="ps-topbar">
+    <div class="ps-topbar-inner">
+      <a class="brand-lockup" href="#home" aria-label="Attender home">
+        <span class="brand-word">Attender</span>
+      </a>
+      <div class="ps-top-tools">
+        <time class="ps-live-clock" id="topBarClock" datetime=""></time>
+        <div class="mode-split" id="modeSplit" role="group" aria-label="View mode">
+          <button type="button" class="mode-half" data-mode="admin" id="modeAdmin">Admin</button>
+          <button type="button" class="mode-half" data-mode="member" id="modeMember">Member</button>
+        </div>
+        <a href="#" id="helpLink">Help</a>
+        <a href="#" id="logoutLink">Sign Out</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="app-header">
+    <div class="header-student">
+      <div class="student-name-row">
+        <div class="student-name" id="headerStudentName">Member</div>
+        <span class="bday-cake hidden" id="headerBirthdayCake" title="Happy Birthday!" aria-label="Birthday today">🎂</span>
+      </div>
+      <div class="student-meta" id="headerStudentMeta"></div>
+    </div>
+    <div class="header-right">
+      <div class="welcome">
+        Signed in as <strong id="welcomeName">member</strong>
+      </div>
+      <div class="header-selects">
+        <div>
+          <span class="hdr-label">Member:</span>
+          <span class="hdr-value" id="studentSelect">Nehemiyah (00001)</span>
+        </div>
+        <div>
+          <span class="hdr-label">Session name:</span>
+          <span class="hdr-value" id="sessionSelect">SCHEDULE TRAINER | 2025-26</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-body">
+    <nav class="sidebar" id="sidebar"></nav>
+
+    <main class="main">
+      <nav class="member-subnav hidden" id="memberSubnav" aria-label="Member pages"></nav>
+      <div class="page-title-row">
+        <h1 class="page-title" id="pageTitle">Member Portal</h1>
+      </div>
+      <div class="breadcrumb" id="breadcrumb">Member > Member Portal</div>
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <footer class="app-footer">
+    © Attender — Personal SIS for your day.
+    &nbsp;|&nbsp; <a href="#">Terms of Use</a>
+  </footer>
+
+  <audio id="classBell" preload="auto" src="audio/class-bell.mp3"></audio>
+
+  <script src="js/store.js"></script>
+  <script src="js/weather.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

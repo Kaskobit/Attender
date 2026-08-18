@@ -1,0 +1,11 @@
+{"date": "2026-07-30", "status": "present", "checkedInAt": "", "note": "test", "name": "Nehemiyah", "memberNumber": "", "loggedAt": "2026-07-31T04:55:55.530609+00:00"}
+{"date": "2026-07-30", "status": "late", "checkedInAt": "2026-07-31T04:40:18.211Z", "note": "Checked in late (simulated day)", "name": "Nehemiyah", "memberNumber": "00001", "loggedAt": "2026-07-31T05:00:05.704629+00:00"}
+{"date": "2026-07-31", "status": "present", "checkedInAt": "2026-07-31T05:02:11.194Z", "note": "On time (simulated day)", "name": "Nehemiyah", "memberNumber": "00001", "loggedAt": "2026-07-31T05:02:11.202938+00:00"}
+{"date": "2026-07-31", "status": "present", "checkedInAt": "2026-07-31T05:04:38.425Z", "note": "On time (simulated day)", "name": "Nehemiyah", "memberNumber": "00001", "loggedAt": "2026-07-31T05:04:38.435258+00:00"}
+{"date": "2026-07-31", "status": "late", "checkedInAt": "2026-07-31T05:06:00.7600046Z", "note": "Checked in late", "name": "Nehemiyah", "memberNumber": "00001", "loggedAt": "2026-07-31T05:06:01.101517+00:00"}
+{"date": "2026-06-05", "status": "absent", "checkedInAt": "", "note": "Auto-marked", "name": "Nehemiyah", "memberNumber": "00001", "loggedAt": "2026-07-31T05:51:15.168517+00:00"}
+{"date": "2026-08-02", "status": "late", "checkedInAt": "2026-08-03T04:39:23.660Z", "note": "Checked in late (simulated day)", "name": "Nehemiyah", "memberNumber": "00001", "loggedAt": "2026-08-04T08:10:12.087856+00:00"}
+{"date": "2026-08-05", "status": "present", "checkedInAt": "2026-08-05T12:14:25.721Z", "note": "On time", "name": "Nehemiyah", "memberNumber": "00001", "loggedAt": "2026-08-06T21:46:28.946158+00:00"}
+{"date": "2026-08-06", "status": "absent", "checkedInAt": "", "note": "Auto-marked", "name": "Nehemiyah", "memberNumber": "00001", "loggedAt": "2026-08-06T21:46:28.946158+00:00"}
+{"date": "2026-08-07", "status": "present", "checkedInAt": "2026-08-07T11:56:35.604Z", "note": "On time", "name": "Nehemiyah", "memberNumber": "00001", "loggedAt": "2026-08-07T11:56:35.614297+00:00"}
+{"date": "2026-08-18", "status": "present", "checkedInAt": "2026-08-18T13:24:08.174Z", "note": "On time", "name": "Nehemiyah", "memberNumber": "00001", "loggedAt": "2026-08-18T13:24:08.202248+00:00"}

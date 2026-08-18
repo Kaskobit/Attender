@@ -1,0 +1,821 @@
+{
+  "credentials": {
+    "username": "member",
+    "password": "attend"
+  },
+  "session": {
+    "loggedIn": true,
+    "username": "member",
+    "viewMode": "member"
+  },
+  "profile": {
+    "name": "Nehemiyah",
+    "studentNumber": "00001",
+    "email": "you@example.com",
+    "gradeLevel": "Member",
+    "phone": "",
+    "dob": "2006-12-31",
+    "address1": "Home Base",
+    "city": "Hazel Green",
+    "state": "",
+    "zip": "35750",
+    "snapCode": "attnd0001",
+    "schoolName": "SCHEDULE TRAINER",
+    "sessionLabel": "2025-26"
+  },
+  "settings": {
+    "dayStart": "08:30",
+    "dayEnd": "15:30",
+    "workDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "brandOrg": "SCHEDULE TRAINER",
+    "testTornadoWatch": false,
+    "simulateActiveDay": false,
+    "simulateWeatherCancel": false,
+    "simulateBirthday": false
+  },
+  "geo": {
+    "key": "hazel green, 35750",
+    "lat": 34.9496,
+    "lon": -86.5935,
+    "matched": "Hazel Green, AL 35750",
+    "source": "zip",
+    "updatedAt": "2026-07-31T07:46:33.787Z"
+  },
+  "schedule": [
+    {
+      "id": "p1",
+      "period": "1",
+      "name": "Breakfast / Morning Start",
+      "start": "08:25",
+      "end": "09:00",
+      "location": "Home",
+      "color": "breakfast"
+    },
+    {
+      "id": "p2",
+      "period": "2(A)",
+      "name": "Personal Desk Work",
+      "start": "09:05",
+      "end": "10:20",
+      "location": "Home Office",
+      "color": "work"
+    },
+    {
+      "id": "p3",
+      "period": "3",
+      "name": "Gym / Movement",
+      "start": "10:30",
+      "end": "11:20",
+      "location": "Gym",
+      "color": "gym"
+    },
+    {
+      "id": "p4",
+      "period": "4",
+      "name": "Lunch",
+      "start": "11:30",
+      "end": "12:30",
+      "location": "Home",
+      "color": "lunch"
+    },
+    {
+      "id": "p5",
+      "period": "5",
+      "name": "Projects / Deep Work",
+      "start": "12:40",
+      "end": "15:20",
+      "location": "Home Office",
+      "color": "project"
+    },
+    {
+      "id": "p6",
+      "period": "6",
+      "name": "Dismissal",
+      "start": "15:20",
+      "end": "15:30",
+      "location": "Home",
+      "color": "dismiss"
+    }
+  ],
+  "holidays": [
+    {
+      "id": "nyd-2025",
+      "name": "New Year's Day",
+      "start": "2025-01-01",
+      "end": "2025-01-01",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "mlk-2025",
+      "name": "Martin Luther King Jr. Day",
+      "start": "2025-01-20",
+      "end": "2025-01-20",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "valentine-2025",
+      "name": "Valentine's Day",
+      "start": "2025-02-14",
+      "end": "2025-02-14",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "pres-2025",
+      "name": "Presidents' Day",
+      "start": "2025-02-17",
+      "end": "2025-02-17",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "spring-2025",
+      "name": "Spring Break",
+      "start": "2025-03-10",
+      "end": "2025-03-14",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "stpatrick-2025",
+      "name": "St. Patrick's Day",
+      "start": "2025-03-17",
+      "end": "2025-03-17",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "gf-2025",
+      "name": "Good Friday",
+      "start": "2025-04-18",
+      "end": "2025-04-18",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "easter-2025",
+      "name": "Easter Sunday",
+      "start": "2025-04-20",
+      "end": "2025-04-20",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "mother-2025",
+      "name": "Mother's Day",
+      "start": "2025-05-11",
+      "end": "2025-05-11",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "mem-2025",
+      "name": "Memorial Day",
+      "start": "2025-05-26",
+      "end": "2025-05-26",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "summer-2025",
+      "name": "Summer Break",
+      "start": "2025-06-09",
+      "end": "2025-08-05",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "father-2025",
+      "name": "Father's Day",
+      "start": "2025-06-15",
+      "end": "2025-06-15",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "juneteenth-2025",
+      "name": "Juneteenth",
+      "start": "2025-06-19",
+      "end": "2025-06-19",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "july4-2025",
+      "name": "Independence Day",
+      "start": "2025-07-04",
+      "end": "2025-07-04",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "firstday-2025",
+      "name": "First Day of Attender",
+      "start": "2025-08-06",
+      "end": "2025-08-06",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "labor-2025",
+      "name": "Labor Day",
+      "start": "2025-09-01",
+      "end": "2025-09-01",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "columbus-2025",
+      "name": "Columbus Day / Indigenous Peoples' Day",
+      "start": "2025-10-13",
+      "end": "2025-10-13",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "fall-2025",
+      "name": "Fall Break",
+      "start": "2025-10-13",
+      "end": "2025-10-17",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "halloween-2025",
+      "name": "Halloween",
+      "start": "2025-10-31",
+      "end": "2025-10-31",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "vet-2025",
+      "name": "Veterans Day",
+      "start": "2025-11-11",
+      "end": "2025-11-11",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "thanks-break-2025",
+      "name": "Thanksgiving Break",
+      "start": "2025-11-24",
+      "end": "2025-11-28",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "thanksgiving-2025",
+      "name": "Thanksgiving Day",
+      "start": "2025-11-27",
+      "end": "2025-11-27",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "blackfriday-2025",
+      "name": "Day After Thanksgiving",
+      "start": "2025-11-28",
+      "end": "2025-11-28",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "winter-2025",
+      "name": "Winter Break",
+      "start": "2025-12-22",
+      "end": "2026-01-02",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "xeve-2025",
+      "name": "Christmas Eve",
+      "start": "2025-12-24",
+      "end": "2025-12-24",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "xmas-2025",
+      "name": "Christmas Day",
+      "start": "2025-12-25",
+      "end": "2025-12-25",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "nye-2025",
+      "name": "New Year's Eve",
+      "start": "2025-12-31",
+      "end": "2025-12-31",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "nyd-2026",
+      "name": "New Year's Day",
+      "start": "2026-01-01",
+      "end": "2026-01-01",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "mlk-2026",
+      "name": "Martin Luther King Jr. Day",
+      "start": "2026-01-19",
+      "end": "2026-01-19",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "valentine-2026",
+      "name": "Valentine's Day",
+      "start": "2026-02-14",
+      "end": "2026-02-14",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "pres-2026",
+      "name": "Presidents' Day",
+      "start": "2026-02-16",
+      "end": "2026-02-16",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "spring-2026",
+      "name": "Spring Break",
+      "start": "2026-03-09",
+      "end": "2026-03-13",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "stpatrick-2026",
+      "name": "St. Patrick's Day",
+      "start": "2026-03-17",
+      "end": "2026-03-17",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "gf-2026",
+      "name": "Good Friday",
+      "start": "2026-04-03",
+      "end": "2026-04-03",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "easter-2026",
+      "name": "Easter Sunday",
+      "start": "2026-04-05",
+      "end": "2026-04-05",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "mother-2026",
+      "name": "Mother's Day",
+      "start": "2026-05-10",
+      "end": "2026-05-10",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "mem-2026",
+      "name": "Memorial Day",
+      "start": "2026-05-25",
+      "end": "2026-05-25",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "summer-2026",
+      "name": "Summer Break",
+      "start": "2026-06-08",
+      "end": "2026-08-04",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "juneteenth-2026",
+      "name": "Juneteenth",
+      "start": "2026-06-19",
+      "end": "2026-06-19",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "father-2026",
+      "name": "Father's Day",
+      "start": "2026-06-21",
+      "end": "2026-06-21",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "july4-obs-2026",
+      "name": "Independence Day (Observed)",
+      "start": "2026-07-03",
+      "end": "2026-07-03",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "july4-2026",
+      "name": "Independence Day",
+      "start": "2026-07-04",
+      "end": "2026-07-04",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "firstday-2026",
+      "name": "First Day of Attender",
+      "start": "2026-08-05",
+      "end": "2026-08-05",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "labor-2026",
+      "name": "Labor Day",
+      "start": "2026-09-07",
+      "end": "2026-09-07",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "columbus-2026",
+      "name": "Columbus Day / Indigenous Peoples' Day",
+      "start": "2026-10-12",
+      "end": "2026-10-12",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "fall-2026",
+      "name": "Fall Break",
+      "start": "2026-10-12",
+      "end": "2026-10-16",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "halloween-2026",
+      "name": "Halloween",
+      "start": "2026-10-31",
+      "end": "2026-10-31",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "vet-2026",
+      "name": "Veterans Day",
+      "start": "2026-11-11",
+      "end": "2026-11-11",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "thanks-break-2026",
+      "name": "Thanksgiving Break",
+      "start": "2026-11-23",
+      "end": "2026-11-27",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "thanksgiving-2026",
+      "name": "Thanksgiving Day",
+      "start": "2026-11-26",
+      "end": "2026-11-26",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "blackfriday-2026",
+      "name": "Day After Thanksgiving",
+      "start": "2026-11-27",
+      "end": "2026-11-27",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "winter-2026",
+      "name": "Winter Break",
+      "start": "2026-12-22",
+      "end": "2027-01-02",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "xeve-2026",
+      "name": "Christmas Eve",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "xmas-2026",
+      "name": "Christmas Day",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "nye-2026",
+      "name": "New Year's Eve",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "nyd-2027",
+      "name": "New Year's Day",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "mlk-2027",
+      "name": "Martin Luther King Jr. Day",
+      "start": "2027-01-18",
+      "end": "2027-01-18",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "valentine-2027",
+      "name": "Valentine's Day",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "pres-2027",
+      "name": "Presidents' Day",
+      "start": "2027-02-15",
+      "end": "2027-02-15",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "spring-2027",
+      "name": "Spring Break",
+      "start": "2027-03-08",
+      "end": "2027-03-12",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "stpatrick-2027",
+      "name": "St. Patrick's Day",
+      "start": "2027-03-17",
+      "end": "2027-03-17",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "gf-2027",
+      "name": "Good Friday",
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "easter-2027",
+      "name": "Easter Sunday",
+      "start": "2027-03-28",
+      "end": "2027-03-28",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "mother-2027",
+      "name": "Mother's Day",
+      "start": "2027-05-09",
+      "end": "2027-05-09",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "mem-2027",
+      "name": "Memorial Day",
+      "start": "2027-05-31",
+      "end": "2027-05-31",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "summer-2027",
+      "name": "Summer Break",
+      "start": "2027-06-14",
+      "end": "2027-08-03",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "juneteenth-obs-2027",
+      "name": "Juneteenth (Observed)",
+      "start": "2027-06-18",
+      "end": "2027-06-18",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "juneteenth-2027",
+      "name": "Juneteenth",
+      "start": "2027-06-19",
+      "end": "2027-06-19",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "father-2027",
+      "name": "Father's Day",
+      "start": "2027-06-20",
+      "end": "2027-06-20",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "july4-2027",
+      "name": "Independence Day",
+      "start": "2027-07-04",
+      "end": "2027-07-04",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "july4-obs-2027",
+      "name": "Independence Day (Observed)",
+      "start": "2027-07-05",
+      "end": "2027-07-05",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "firstday-2027",
+      "name": "First Day of Attender",
+      "start": "2027-08-04",
+      "end": "2027-08-04",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "labor-2027",
+      "name": "Labor Day",
+      "start": "2027-09-06",
+      "end": "2027-09-06",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "columbus-2027",
+      "name": "Columbus Day / Indigenous Peoples' Day",
+      "start": "2027-10-11",
+      "end": "2027-10-11",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "fall-2027",
+      "name": "Fall Break",
+      "start": "2027-10-11",
+      "end": "2027-10-15",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "halloween-2027",
+      "name": "Halloween",
+      "start": "2027-10-31",
+      "end": "2027-10-31",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "vet-2027",
+      "name": "Veterans Day",
+      "start": "2027-11-11",
+      "end": "2027-11-11",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "thanks-break-2027",
+      "name": "Thanksgiving Break",
+      "start": "2027-11-22",
+      "end": "2027-11-26",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "thanksgiving-2027",
+      "name": "Thanksgiving Day",
+      "start": "2027-11-25",
+      "end": "2027-11-25",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "blackfriday-2027",
+      "name": "Day After Thanksgiving",
+      "start": "2027-11-26",
+      "end": "2027-11-26",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "winter-2027",
+      "name": "Winter Break",
+      "start": "2027-12-22",
+      "end": "2028-01-02",
+      "type": "break",
+      "closesSchool": true
+    },
+    {
+      "id": "xmas-obs-2027",
+      "name": "Christmas Day (Observed)",
+      "start": "2027-12-24",
+      "end": "2027-12-24",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "xeve-2027",
+      "name": "Christmas Eve",
+      "start": "2027-12-24",
+      "end": "2027-12-24",
+      "type": "observance",
+      "closesSchool": false
+    },
+    {
+      "id": "xmas-2027",
+      "name": "Christmas Day",
+      "start": "2027-12-25",
+      "end": "2027-12-25",
+      "type": "holiday",
+      "closesSchool": true
+    },
+    {
+      "id": "nye-2027",
+      "name": "New Year's Eve",
+      "start": "2027-12-31",
+      "end": "2027-12-31",
+      "type": "observance",
+      "closesSchool": false
+    }
+  ],
+  "attendance": {
+    "2026-08-02": {
+      "status": "late",
+      "checkedInAt": "2026-08-03T04:39:23.660Z",
+      "note": "Checked in late (simulated day)"
+    },
+    "2026-08-05": {
+      "status": "present",
+      "checkedInAt": "2026-08-05T12:14:25.721Z",
+      "note": "On time"
+    },
+    "2026-08-06": {
+      "status": "absent",
+      "checkedInAt": "",
+      "note": "Auto-marked",
+      "reasonId": "mental",
+      "reason": "Mental health day",
+      "reasonOther": "",
+      "reasonAt": "2026-08-06T21:46:28.619Z"
+    },
+    "2026-08-07": {
+      "status": "present",
+      "checkedInAt": "2026-08-07T11:56:35.604Z",
+      "note": "On time"
+    },
+    "2026-08-18": {
+      "status": "present",
+      "checkedInAt": "2026-08-18T13:24:08.174Z",
+      "note": "On time"
+    }
+  },
+  "_savedAt": "2026-08-18T13:24:08.178773+00:00",
+  "holidaysVersion": 4
+}

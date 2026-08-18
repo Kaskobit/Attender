@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Attender — Sign In</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/sis.css" />
+</head>
+<body class="login-page">
+  <div class="login-top">
+    <a class="brand-lockup" href="index.html" aria-label="Attender">
+      <span class="brand-word">Attender</span>
+    </a>
+  </div>
+
+  <div class="login-wrap">
+    <div class="login-card">
+      <div class="login-banner" id="orgBanner">SCHEDULE TRAINER</div>
+      <div class="login-body">
+        <div class="login-error" id="loginError">Invalid username or password.</div>
+        <form id="loginForm" autocomplete="on">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="Username" required autofocus />
+
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Password" required />
+
+          <div class="login-actions">
+            <a href="#" class="forgot" id="forgotLink">Forgot Password?</a>
+            <button type="submit" class="btn btn-primary">Sign In</button>
+          </div>
+        </form>
+      </div>
+      <div class="login-foot">attender</div>
+    </div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script>
+    (function () {
+      function boot() {
+        const data = SIS.get();
+        document.getElementById("orgBanner").textContent = data.settings.brandOrg || "SCHEDULE TRAINER";
+
+        if (data.session.loggedIn) {
+          location.href = "app.html";
+          return;
+        }
+
+        document.getElementById("forgotLink").addEventListener("click", function (e) {
+          e.preventDefault();
+          alert("Default login:\n\nUsername: member\nPassword: attend\n\nChange these under Settings after you sign in.");
+        });
+
+        document.getElementById("loginForm").addEventListener("submit", function (e) {
+          e.preventDefault();
+          const u = document.getElementById("username").value.trim();
+          const p = document.getElementById("password").value;
+          const d = SIS.get();
+          if (u === d.credentials.username && p === d.credentials.password) {
+            SIS.update(function (data) {
+              data.session.loggedIn = true;
+              data.session.username = u;
+            });
+            location.href = "app.html";
+          } else {
+            const err = document.getElementById("loginError");
+            err.style.display = "block";
+          }
+        });
+      }
+
+      SIS.hydrate().then(boot).catch(boot);
+    })();
+  </script>
+</body>
+</html>
