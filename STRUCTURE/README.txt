@@ -14,8 +14,12 @@ Vercel
 ------
 Connect the GitHub repo in Vercel with the default settings.
 The site serves from STRUCTURE/ and uses /api routes for data, geocode, and weather.
-Add a Vercel Blob store named attender-save.json for cloud persistence across devices.
-Without Blob, each browser keeps its own copy in localStorage.
+
+Blob storage (attender-save) is connected to the Vercel project for cloud persistence.
+On first load, the API seeds Blob from SAVE DATA/attender-save.json if empty.
+Local setup scripts:
+  npm run blob:setup   # create + connect a Blob store
+  npm run blob:seed    # upload current save file to Blob
 
 Login
 -----

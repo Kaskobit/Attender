@@ -2,7 +2,14 @@
   "name": "attender",
   "private": true,
   "type": "module",
+  "scripts": {
+    "blob:setup": "vercel blob create-store attender-save --access public --yes",
+    "blob:seed": "vercel blob put \"SAVE DATA/attender-save.json\" --pathname attender-save.json --content-type application/json --access public --allow-overwrite"
+  },
   "dependencies": {
     "@vercel/blob": "^0.27.3"
+  },
+  "devDependencies": {
+    "vercel": "^59.1.4"
   }
 }
