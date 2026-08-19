@@ -1,5 +1,5 @@
-import { readSave, writeSave } from "../../lib/save.js";
-import { readJsonBody, withCors } from "../../lib/http.js";
+import { readSave, writeSave } from "../lib/save.js";
+import { readJsonBody, withCors } from "../lib/http.js";
 
 async function handler(req, res) {
   if (req.method === "GET") {

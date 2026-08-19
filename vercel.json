@@ -2,6 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "outputDirectory": "STRUCTURE",
   "cleanUrls": true,
+  "functions": {
+    "api/**/*.js": {
+      "includeFiles": "{lib,SAVE DATA}/**"
+    }
+  },
   "headers": [
     {
       "source": "/api/(.*)",

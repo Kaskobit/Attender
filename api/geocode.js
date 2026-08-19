@@ -1,4 +1,4 @@
-import { geocodeAddress } from "../../lib/geocode.js";
+import { geocodeAddress } from "../lib/geocode.js";
 import { withCors } from "../lib/http.js";
 
 async function handler(req, res) {

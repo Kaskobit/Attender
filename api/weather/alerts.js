@@ -1,5 +1,5 @@
-import { fetchNwsAlerts } from "../../../lib/geocode.js";
-import { withCors } from "../../../lib/http.js";
+import { fetchNwsAlerts } from "../../lib/geocode.js";
+import { withCors } from "../../lib/http.js";
 
 async function handler(req, res) {
   if (req.method !== "GET") {
