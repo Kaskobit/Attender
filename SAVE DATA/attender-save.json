@@ -814,8 +814,44 @@
       "status": "present",
       "checkedInAt": "2026-08-18T13:24:08.174Z",
       "note": "On time"
+    },
+    "2026-08-17": {
+      "status": "absent",
+      "checkedInAt": "",
+      "note": "Auto-marked",
+      "reasonId": "travel",
+      "reason": "Travel / away",
+      "reasonOther": "",
+      "reasonAt": "2026-08-18T14:46:00.145Z"
+    },
+    "2026-08-14": {
+      "status": "absent",
+      "checkedInAt": "",
+      "note": "Auto-marked",
+      "reasonId": "travel",
+      "reason": "Travel / away",
+      "reasonOther": "",
+      "reasonAt": "2026-08-18T14:46:05.816Z"
+    },
+    "2026-08-13": {
+      "status": "absent",
+      "checkedInAt": "",
+      "note": "Auto-marked",
+      "reasonId": "travel",
+      "reason": "Travel / away",
+      "reasonOther": "",
+      "reasonAt": "2026-08-18T14:46:08.062Z"
+    },
+    "2026-08-12": {
+      "status": "absent",
+      "checkedInAt": "",
+      "note": "Auto-marked",
+      "reasonId": "travel",
+      "reason": "Travel / away",
+      "reasonOther": "",
+      "reasonAt": "2026-08-18T14:46:09.958Z"
     }
   },
-  "_savedAt": "2026-08-18T13:24:08.178773+00:00",
+  "_savedAt": "2026-08-18T14:46:09.964980+00:00",
   "holidaysVersion": 4
 }
